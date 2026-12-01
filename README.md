@@ -2,6 +2,12 @@
 
 ESP32-based Bluetooth controlled car with ultrasonic obstacle detection.
 
+## Physical build
+
+![Bluetooth-controlled car chassis during assembly, showing the wheels, motor driver board, and wiring](docs/images/bt-car-assembly.jpg)
+
+This photo documents the physical chassis assembly. It is not a test result for Bluetooth control or obstacle detection.
+
 ## Hardware Requirements
 
 - ESP32 DevKit V1 (or compatible)
